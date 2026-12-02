@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.0.22] - 2026-12-02
+
+### Changed
+
+- Updated Angular to 22.3, Bootstrap to 5.3.9, and ESLint, `angular-eslint` and `typescript-eslint`
+  to their latest minor versions, which fixes the npm audit findings in `cross-spawn`
+  (GHSA-ghv9-86vm-4v8m), `vite` (GHSA-9jrq-w75r-8gcw, GHSA-rq7h-c2jc-7f22 and others), `zod`
+  (GHSA-mrhx-c7xc-m3w5), `fast-uri` and `minimatch`. All of them were in build and lint tooling.
+  TypeScript stays at 6.0, since Angular 22.3 does not support TypeScript 7 yet.
+
 ## [1.0.21] - 2026-10-09
 
 ### Changed
